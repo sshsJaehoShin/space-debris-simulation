@@ -1,0 +1,8 @@
+.review_tmp/
+__pycache__/
+*.py[cod]
+*.inspect.ndjson
+~$*
+.venv/
+reproduced/
+*.bundle
